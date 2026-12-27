@@ -4,3 +4,6 @@ langchain-community
 pypdf
 pymupdf
 langchain-docling
+sentence-transformers
+faiss-cpu
+chromadb
