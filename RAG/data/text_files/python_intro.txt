@@ -1,0 +1,14 @@
+Python programming introduction
+
+    Python is high level,interpreted programming language known for it simplicity and readability.
+    Created by Guido van Rossum and first release in 1991, python has become one of the popular programming language 
+    in the world .
+
+    key features:
+    - Easy to learn and use
+    - Extensive standard library
+    - Cross-platform compatiblity
+    - Strong community support
+
+    Python is widely used in web development, data science, AI and autopmation.
+    

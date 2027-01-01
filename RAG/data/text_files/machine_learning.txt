@@ -1,0 +1,5 @@
+Machine learning basics
+    Machine is the subset of the AI that enable system to learn and improve from experience without 
+    being explicitly programmed. It focuses on developing the computer programs that can use the data and use it to learn for themselves.
+
+    
